@@ -1,20 +1,20 @@
 {
-  "name": "pulsing",
-  "package": "pulsing",
-  "version": "1.0.0",
-  "title": "مكتبة pulsing — مكتبة pulsing للغة APL للغة APL",
-  "description": "مكتبة pulsing للغة APL. كلمات عربية للغة APL تلف حزمة pulsing.",
-  "entry": "pulsing_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pulsing"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pulsing"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pulsing"
+ "name": "pulsing",
+ "package": "pulsing",
+ "version": "1.0.0",
+ "title": "مكتبة pulsing للغة APL",
+ "description": "مكتبة pulsing للغة APL. كلمات عربية للغة APL تلف حزمة pulsing.",
+ "entry": "pulsing_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pulsing"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pulsing"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pulsing"
 }
