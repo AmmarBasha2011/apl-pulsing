@@ -3,7 +3,7 @@
  "package": "pulsing",
  "version": "1.0.0",
  "title": "مكتبة pulsing للغة APL",
- "description": "مكتبة pulsing للغة APL. كلمات عربية للغة APL تلف حزمة pulsing.",
+ "description": "بيئة تشغيل وكلاء موزّعة بأسماء عربية: الاكتشاف والتدفّق والجلسات.",
  "entry": "pulsing_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
