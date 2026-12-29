@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pulsing للغة APL
 
 مكتبة pulsing للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pulsing`.
